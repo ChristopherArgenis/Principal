@@ -41,7 +41,7 @@ const A: React.FC = () => (
 // B · solución: antes y después
 const B: React.FC = () => (
   <FondoLienzo foco={[640, 380]}>
-    <Txt x={258} y={36} s={136} c={VZ.amarillo}>1 PALABRA</Txt>
+    <div style={{ position: "absolute", left: 95, width: 1120, top: 36, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 140, lineHeight: 1, color: VZ.amarillo, ...CONTORNO_VZ }}>1 PALABRA</div>
     <Tarjeta x={95} y={205} w={510} h={390} c={VZ.rojo}><Caja x={45} y={35} w={400} h={300}><Datos modo="plot" w={400} h={300} color={VZ.rojo} g={3} /></Caja></Tarjeta>
     <Tarjeta x={705} y={205} w={510} h={390} c={VZ.verde}><Caja x={45} y={35} w={400} h={300}><Datos modo="scatter" w={400} h={300} color={VZ.verde} g={8} /></Caja></Tarjeta>
     <div style={{ position: "absolute", left: 565, top: 325, width: 180, height: 150, background: VZ.tinta, clipPath: "polygon(0 22%, 55% 22%, 55% 0, 100% 50%, 55% 100%, 55% 78%, 0 78%)" }} />

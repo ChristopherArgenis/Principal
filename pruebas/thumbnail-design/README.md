@@ -6,4 +6,4 @@ Video: Visualización en Python #1, «Gráficas básicas con Matplotlib». Compa
 - A: curiosidad, solo el problema. B: antes y después. C: sin texto.
 - Datos: Palmer Penguins (CC0), 342 pingüinos, en el orden original de la tabla.
 - `miniaturas-v01.tsx` usa el kit de `Py_UniversoDC_YT` (`src/kit/miniViz.tsx`); se corre desde la carpeta `src/` de ese repositorio.
-- Resultado: pendiente de decisión.
+- Resultado: el dueño eligió la B (`v01-B.png`, componente `B`). La skill ayudó y pasa a Py_UniversoDC_YT.
